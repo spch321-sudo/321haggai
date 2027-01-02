@@ -2,7 +2,7 @@
 const MEM_BOOK = "Haggai", MEM_REF = "Haggai", MEM_ABBR = [], MEM_UNIT = "Chapter", MEM_APP = "Haggai Study Notes";
 const MEM_BANK = {
   1: { ask: ["Sent by the LORD, what message did the prophet Haggai speak to the people?", 13, 13], cloze: ["I am", "with you"],
-       keys: [["House", "The LORD’s house lies waste, while the people dwell in their paneled houses", "1:1–4"], ["Consider", "The command given twice: Consider your ways", "1:5–11"], ["Stirred", "God stirred up the spirit of them all, and they came and worked", "1:12–15"]],
+       keys: [["House", "The LORD’s house lies waste, while the people dwell in their paneled houses", "1:1–4, 9"], ["Consider", "The command given twice: Consider your ways", "1:5–11"], ["Stirred", "God stirred up the spirit of them all, and they came and worked", "1:12–15"]],
        pic: "A temple that is nothing but a foundation, with a neat row of new houses beside it; a man with an axe on his shoulder goes up the mountain to bring wood, and a beam of light from heaven falls on the foundation." },
   2: { ask: ["What does God promise about the latter glory of this house?", 9, 9], cloze: ["latter", "peace"],
        keys: [["Strong", "Be strong, all of you, and work, for I am with you", "2:1–5"], ["Glory", "God will fill this house with glory, and the latter will be greater", "2:6–9"], ["Seal", "God has chosen Zerubbabel and makes him like a signet ring", "2:20–23"]],
